@@ -1,0 +1,10 @@
+# Integrated Energy System dual-layer optimization (Python)
+# Recommended: conda env power-opt with Python 3.11+
+
+pyomo>=6.7
+highspy>=1.5
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.9
+scipy>=1.11
+tqdm>=4.66

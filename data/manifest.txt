@@ -1,0 +1,9 @@
+source_dir=D:\电力系统学习\综合能源系统复现\基于matlab版本（原版本）
+mat_files=7
+p_load_real=D:\电力系统学习\综合能源系统复现\python版本\data\p_load_real.npz
+h_load_real=D:\电力系统学习\综合能源系统复现\python版本\data\h_load_real.npz
+c_load_real=D:\电力系统学习\综合能源系统复现\python版本\data\c_load_real.npz
+load_fore_data=D:\电力系统学习\综合能源系统复现\python版本\data\load_fore_data.npz
+max_p_wt=D:\电力系统学习\综合能源系统复现\python版本\data\max_p_wt.npz
+max_p_pv=D:\电力系统学习\综合能源系统复现\python版本\data\max_p_pv.npz
+normal_PSO=D:\电力系统学习\综合能源系统复现\python版本\data\normal_PSO.npz
